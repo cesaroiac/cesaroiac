@@ -1,6 +1,6 @@
 ## Olá, eu sou o Caio César, desenvolvedor Full-Stack e cofundador da Rycle!
 
-Para mais detalhes dos sistemas privados desenvolvidos pela **Rycle**, sugiro que acessem nosso site institucional clicando [aqui](https://codezy.pt/)
+Para mais detalhes dos sistemas privados desenvolvidos pela **Rycle**, sugiro que acessem nosso site institucional clicando [aqui](https://www.codezy.pt/)
 
 ---
 
